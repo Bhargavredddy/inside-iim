@@ -1,5 +1,5 @@
 # Aura: AI Investment Research & Intelligence Agent
-
+live link: https://inside-iim-git-main-bhargavredddys-projects.vercel.app/
 Aura is a production-ready, beautiful, and agentic **AI Investment Research Assistant**. It is built with **Next.js**, **React**, and **LangGraph.js**. 
 
 It takes a company name (e.g., "Apple", "Nvidia", "Tesla"), resolves it to a stock ticker, fetches real-time financial statements and recent news articles, performs qualitative and quantitative analysis, and holds a mock "Investment Committee" to deliver a final decision: **INVEST** or **PASS** with a comprehensive investment thesis dossier.
